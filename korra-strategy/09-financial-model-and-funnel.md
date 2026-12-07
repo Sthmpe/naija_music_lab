@@ -1,5 +1,7 @@
 # 09. Financial model and the 1,000-customer funnel
 
+> **Updated 7 Dec 2026:** team of 1, budget NGN 100,000, contracted = signed. Where this file assumes a team of 3, NGN 2.5m startup, or paid-only customers, file 11 (`11-solo-bootstrap-revision.md`) governs.
+
 **Every input is an unverified hypothesis I chose so the tool could run.** None is a quote, a supplier price or customer data. Replace each with real figures. The tool prints a "$" sign; read all values as naira (NGN). Raw runs: `../founder/scen/*-cfo.md`.
 
 ## Inputs (same for all scenarios)

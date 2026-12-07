@@ -1,5 +1,7 @@
 # Korra HQ Bytes: founding-team verdict and strategy index
 
+> **Updated 7 Dec 2026:** team of 1, budget NGN 100,000, contracted = signed. Where this file assumes a team of 3, NGN 2.5m startup, or paid-only customers, file 11 (`11-solo-bootstrap-revision.md`) governs.
+
 Written 7 December 2026. Method: the Founder skill pack (board, CFO) plus web research. Facts carry a source; everything else is a hypothesis to test.
 
 ## The straight answer
@@ -30,5 +32,6 @@ Team size, budget, runway, database size/freshness/accuracy, any customer eviden
 | 08 | `08-december-execution-blueprint.md` | Objectives, daily schedule, milestones |
 | 09 | `09-financial-model-and-funnel.md` | Three scenarios, 1,000-customer funnel |
 | 10 | `10-experiments-and-next-actions.md` | Ranked experiments, next 72 hours |
+| 11 | `11-solo-bootstrap-revision.md` | **Current plan:** solo founder, NGN 100,000, signed vs paying, database profiling step |
 
 Raw tool output: `../founder/` (idea, board brief and memos, `scen/` CFO runs).

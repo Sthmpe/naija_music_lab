@@ -1,5 +1,7 @@
 # 08. December execution blueprint (7 to 31 December 2026)
 
+> **Updated 7 Dec 2026:** team of 1, budget NGN 100,000, contracted = signed. Where this file assumes a team of 3, NGN 2.5m startup, or paid-only customers, file 11 (`11-solo-bootstrap-revision.md`) governs.
+
 Product build and selling run in parallel: sell with a manually verified demo while the engine is built behind it.
 
 ## Honest December targets (replace the 1,000 target)
