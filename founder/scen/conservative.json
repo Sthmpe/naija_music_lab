@@ -1,0 +1,67 @@
+{
+ "unit": "client-month (one paying business, one month)",
+ "price": 30000,
+ "variable": [
+  {
+   "label": "AI compute + data refresh per client (estimate)",
+   "cost": 4000
+  },
+  {
+   "label": "Payment processing ~2% (estimate)",
+   "cost": 600
+  },
+  {
+   "label": "WhatsApp/email delivery (estimate)",
+   "cost": 1500
+  },
+  {
+   "label": "Onboarding + support time (estimate)",
+   "cost": 3000
+  }
+ ],
+ "fixed_monthly": [
+  {
+   "label": "Team of 3 (estimate)",
+   "cost": 1800000
+  },
+  {
+   "label": "Infrastructure + tools (estimate)",
+   "cost": 400000
+  },
+  {
+   "label": "Marketing + partnerships (estimate)",
+   "cost": 600000
+  }
+ ],
+ "startup": [
+  {
+   "label": "Demo engine build + database measurement (estimate)",
+   "cost": 1200000
+  },
+  {
+   "label": "Company registration, legal, contracts (estimate)",
+   "cost": 400000
+  },
+  {
+   "label": "Launch outreach + pilot incentives (estimate)",
+   "cost": 900000
+  }
+ ],
+ "days_per_month": 30,
+ "business": "Korra HQ Bytes (conservative scenario, ALL INPUTS ARE UNVERIFIED HYPOTHESES, currency NGN)",
+ "ramp_per_day": [
+  0.067,
+  0.167,
+  0.333,
+  0.533,
+  0.8,
+  1.067,
+  1.333,
+  1.667,
+  2.0,
+  2.4,
+  2.833,
+  3.333
+ ],
+ "plan_per_day": 3.333
+}
